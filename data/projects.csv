@@ -1,0 +1,101 @@
+﻿ProjectID,ProjectName,Department,ProjectManager,StartDate,DueDate,ActualCompletionDate,ProjectStatus,CompletionPercentage,ProjectBudget,ActualSpend
+P001,Customer Portal - Finance 01,Finance,Alex Morgan,2025-01-12,2025-05-29,2025-05-20,Completed,100,87919.00,81764.67
+P002,Cloud Migration - Operations 01,Operations,Jamie Patel,2025-01-23,2025-06-26,2025-06-18,Completed,100,95838.00,90087.72
+P003,Inventory Optimization - Technology 01,Technology,Taylor Chen,2025-02-03,2025-07-24,2025-07-17,Completed,100,103757.00,98569.15
+P004,Finance Automation - Human Resources 01,Human Resources,Riley Brooks,2025-02-14,2025-08-21,2025-08-15,Completed,100,111676.00,107208.96
+P005,Data Governance - Marketing 01,Marketing,Casey Rivera,2025-02-25,2025-09-18,2025-09-13,Completed,100,119595.00,116007.15
+P006,Learning Platform - Customer Experience 01,Customer Experience,Jordan Kim,2025-03-08,2025-10-16,2025-10-12,Completed,100,127514.00,124963.72
+P007,Service Redesign - Supply Chain 01,Supply Chain,Avery Singh,2025-03-19,2025-11-13,2025-11-10,Completed,100,135433.00,134078.67
+P008,Security Upgrade - Legal 01,Legal,Quinn Bailey,2025-03-30,2025-12-11,2025-12-09,Completed,100,143352.00,143352.00
+P009,Regional Expansion - Finance 01,Finance,Morgan Reed,2025-04-10,2026-01-08,2026-01-07,Completed,100,151271.00,152783.71
+P010,Workforce Planning - Operations 01,Operations,Drew Foster,2025-04-21,2026-02-05,2026-02-05,Completed,100,159190.00,162373.80
+P011,Reporting Modernization - Technology 01,Technology,Alex Morgan,2025-05-02,2026-03-05,2026-03-06,Completed,100,167109.00,172122.27
+P012,Supplier Integration - Human Resources 01,Human Resources,Jamie Patel,2025-05-13,2026-04-02,2026-04-04,Completed,100,175028.00,182029.12
+P013,Mobile Experience - Marketing 01,Marketing,Taylor Chen,2025-05-24,2026-04-30,2026-05-03,Completed,100,182947.00,192094.35
+P014,Process Improvement - Customer Experience 01,Customer Experience,Riley Brooks,2025-06-04,2026-05-28,2026-06-01,Completed,100,190866.00,202317.96
+P015,Network Refresh - Supply Chain 01,Supply Chain,Casey Rivera,2025-06-15,2025-10-28,2025-11-02,Completed,100,198785.00,212699.95
+P016,Customer Portal - Legal 02,Legal,Jordan Kim,2025-06-26,2025-11-25,2025-12-01,Completed,100,206704.00,223240.32
+P017,Cloud Migration - Finance 02,Finance,Avery Singh,2025-07-07,2025-12-23,2025-12-30,Completed,100,214623.00,233939.07
+P018,Inventory Optimization - Operations 02,Operations,Quinn Bailey,2025-07-18,2026-01-20,2026-01-28,Completed,100,222542.00,244796.20
+P019,Finance Automation - Technology 02,Technology,Morgan Reed,2025-07-29,2026-02-17,2026-02-26,Completed,100,230461.00,255811.71
+P020,Data Governance - Human Resources 02,Human Resources,Drew Foster,2025-08-09,2026-03-17,2026-03-27,Completed,100,238380.00,219309.60
+P021,Learning Platform - Marketing 02,Marketing,Alex Morgan,2025-08-20,2026-04-14,2026-04-25,Completed,100,246299.00,229058.07
+P022,Service Redesign - Customer Experience 02,Customer Experience,Jamie Patel,2025-08-31,2026-05-12,2026-05-24,Completed,100,254218.00,238964.92
+P023,Security Upgrade - Supply Chain 02,Supply Chain,Taylor Chen,2025-09-11,2026-06-09,2026-06-22,Completed,100,262137.00,249030.15
+P024,Regional Expansion - Legal 02,Legal,Riley Brooks,2025-09-22,2026-07-07,2026-07-21,Completed,100,270056.00,259253.76
+P025,Workforce Planning - Finance 02,Finance,Casey Rivera,2025-10-03,2026-08-04,2026-08-19,Completed,100,277975.00,269635.75
+P026,Reporting Modernization - Operations 02,Operations,Jordan Kim,2025-10-14,2026-09-01,,In Progress,95,285894.00,145805.94
+P027,Supplier Integration - Technology 02,Technology,Avery Singh,2025-10-25,2026-09-29,,In Progress,95,293813.00,152782.76
+P028,Mobile Experience - Human Resources 02,Human Resources,Quinn Bailey,2025-11-05,2026-10-27,,In Progress,95,301732.00,159917.96
+P029,Process Improvement - Marketing 02,Marketing,Morgan Reed,2025-11-16,2026-03-29,,In Progress,95,309651.00,167211.54
+P030,Network Refresh - Customer Experience 02,Customer Experience,Drew Foster,2025-11-27,2026-04-26,,In Progress,95,317570.00,174663.50
+P031,Customer Portal - Supply Chain 03,Supply Chain,Alex Morgan,2025-12-08,2026-05-24,,In Progress,95,325489.00,182273.84
+P032,Cloud Migration - Legal 03,Legal,Jamie Patel,2025-12-19,2026-06-21,,In Progress,95,333408.00,190042.56
+P033,Inventory Optimization - Finance 03,Finance,Taylor Chen,2025-12-30,2026-07-19,,In Progress,95,341327.00,197969.66
+P034,Finance Automation - Operations 03,Operations,Riley Brooks,2026-01-10,2026-08-16,,In Progress,95,349246.00,206055.14
+P035,Data Governance - Technology 03,Technology,Casey Rivera,2026-01-21,2026-09-13,,In Progress,95,357165.00,214299.00
+P036,Learning Platform - Human Resources 03,Human Resources,Jordan Kim,2026-02-01,2026-10-11,,In Progress,95,365084.00,222701.24
+P037,Service Redesign - Marketing 03,Marketing,Avery Singh,2026-02-12,2026-11-08,,In Progress,92,373003.00,231261.86
+P038,Security Upgrade - Customer Experience 03,Customer Experience,Quinn Bailey,2026-02-23,2026-12-06,,In Progress,83,380922.00,239980.86
+P039,Regional Expansion - Supply Chain 03,Supply Chain,Morgan Reed,2026-03-06,2027-01-03,,In Progress,75,388841.00,248858.24
+P040,Workforce Planning - Legal 03,Legal,Drew Foster,2026-03-17,2027-01-31,,In Progress,69,396760.00,257894.00
+P041,Reporting Modernization - Finance 03,Finance,Alex Morgan,2026-03-28,2027-02-28,,In Progress,63,404679.00,267088.14
+P042,Supplier Integration - Operations 03,Operations,Jamie Patel,2026-04-08,2027-03-28,,In Progress,58,412598.00,276440.66
+P043,Mobile Experience - Technology 03,Technology,Taylor Chen,2026-04-19,2026-08-28,,In Progress,95,420517.00,285951.56
+P044,Process Improvement - Human Resources 03,Human Resources,Riley Brooks,2026-04-30,2026-09-25,,In Progress,95,428436.00,295620.84
+P045,Network Refresh - Marketing 03,Marketing,Casey Rivera,2026-05-11,2026-10-23,,In Progress,95,436355.00,305448.50
+P046,Customer Portal - Customer Experience 04,Customer Experience,Jordan Kim,2026-05-22,2026-11-20,,In Progress,93,444274.00,315434.54
+P047,Cloud Migration - Supply Chain 04,Supply Chain,Avery Singh,2026-06-02,2026-12-18,,In Progress,80,452193.00,325578.96
+P048,Inventory Optimization - Legal 04,Legal,Quinn Bailey,2026-06-13,2027-01-15,,In Progress,70,460112.00,335881.76
+P049,Finance Automation - Finance 04,Finance,Morgan Reed,2026-06-24,2027-02-12,,In Progress,62,468031.00,346342.94
+P050,Data Governance - Operations 04,Operations,Drew Foster,2026-07-05,2027-03-12,,In Progress,55,475950.00,356962.50
+P051,Learning Platform - Technology 04,Technology,Alex Morgan,2025-01-02,2025-09-26,,In Progress,95,483869.00,367740.44
+P052,Service Redesign - Human Resources 04,Human Resources,Jamie Patel,2025-01-13,2025-10-24,,In Progress,95,491788.00,378676.76
+P053,Security Upgrade - Marketing 04,Marketing,Taylor Chen,2025-01-24,2025-11-21,,In Progress,95,499707.00,389771.46
+P054,Regional Expansion - Customer Experience 04,Customer Experience,Riley Brooks,2025-02-04,2025-12-19,,In Progress,95,507626.00,401024.54
+P055,Workforce Planning - Supply Chain 04,Supply Chain,Casey Rivera,2025-02-15,2026-01-16,,In Progress,95,515545.00,128886.25
+P056,Reporting Modernization - Legal 04,Legal,Jordan Kim,2025-02-26,2026-02-13,,In Progress,95,523464.00,136100.64
+P057,Supplier Integration - Finance 04,Finance,Avery Singh,2025-03-09,2025-07-16,,In Progress,95,531383.00,143473.41
+P058,Mobile Experience - Operations 04,Operations,Quinn Bailey,2025-03-20,2025-08-13,,In Progress,95,539302.00,151004.56
+P059,Process Improvement - Technology 04,Technology,Morgan Reed,2025-03-31,2025-09-10,,In Progress,95,547221.00,158694.09
+P060,Network Refresh - Human Resources 04,Human Resources,Drew Foster,2025-04-11,2025-10-08,,In Progress,95,555140.00,166542.00
+P061,Customer Portal - Marketing 05,Marketing,Alex Morgan,2025-04-22,2025-11-05,,In Progress,95,563059.00,174548.29
+P062,Cloud Migration - Customer Experience 05,Customer Experience,Jamie Patel,2025-05-03,2025-12-03,,In Progress,95,570978.00,182712.96
+P063,Inventory Optimization - Supply Chain 05,Supply Chain,Taylor Chen,2025-05-14,2025-12-31,,In Progress,95,578897.00,191036.01
+P064,Finance Automation - Legal 05,Legal,Riley Brooks,2025-05-25,2026-01-28,,In Progress,95,586816.00,199517.44
+P065,Data Governance - Finance 05,Finance,Casey Rivera,2025-06-05,2026-02-25,,In Progress,95,594735.00,208157.25
+P066,Learning Platform - Operations 05,Operations,Jordan Kim,2025-06-16,2026-03-25,,In Progress,95,602654.00,216955.44
+P067,Service Redesign - Technology 05,Technology,Avery Singh,2025-06-27,2026-04-22,,In Progress,95,610573.00,225912.01
+P068,Security Upgrade - Human Resources 05,Human Resources,Quinn Bailey,2025-07-08,2026-05-20,,In Progress,95,618492.00,235026.96
+P069,Regional Expansion - Marketing 05,Marketing,Morgan Reed,2025-07-19,2026-06-17,,In Progress,95,626411.00,244300.29
+P070,Workforce Planning - Customer Experience 05,Customer Experience,Drew Foster,2025-07-30,2026-07-15,,In Progress,95,634330.00,253732.00
+P071,Reporting Modernization - Supply Chain 05,Supply Chain,Alex Morgan,2025-08-10,2025-12-15,,In Progress,95,642249.00,263322.09
+P072,Supplier Integration - Legal 05,Legal,Jamie Patel,2025-08-21,2026-01-12,,In Progress,95,650168.00,273070.56
+P073,Mobile Experience - Finance 05,Finance,Taylor Chen,2025-09-01,2026-02-09,,In Progress,95,658087.00,282977.41
+P074,Process Improvement - Operations 05,Operations,Riley Brooks,2025-09-12,2026-03-09,,In Progress,95,666006.00,293042.64
+P075,Network Refresh - Technology 05,Technology,Casey Rivera,2025-09-23,2026-04-06,,In Progress,95,673925.00,303266.25
+P076,Customer Portal - Human Resources 06,Human Resources,Jordan Kim,2025-10-04,2026-05-04,,In Progress,95,681844.00,313648.24
+P077,Cloud Migration - Marketing 06,Marketing,Avery Singh,2025-10-15,2026-06-01,,In Progress,95,689763.00,324188.61
+P078,Inventory Optimization - Customer Experience 06,Customer Experience,Quinn Bailey,2025-10-26,2026-06-29,,In Progress,95,697682.00,334887.36
+P079,Finance Automation - Supply Chain 06,Supply Chain,Morgan Reed,2025-11-06,2026-07-27,,In Progress,95,705601.00,345744.49
+P080,Data Governance - Legal 06,Legal,Drew Foster,2025-11-17,2026-08-24,,In Progress,95,713520.00,356760.00
+P081,Learning Platform - Finance 06,Finance,Alex Morgan,2025-11-28,2026-09-21,,Not Started,0,721439.00,21643.17
+P082,Service Redesign - Operations 06,Operations,Jamie Patel,2025-12-09,2026-10-19,,Not Started,0,729358.00,29174.32
+P083,Security Upgrade - Technology 06,Technology,Taylor Chen,2025-12-20,2026-11-16,,Not Started,0,737277.00,36863.85
+P084,Regional Expansion - Human Resources 06,Human Resources,Riley Brooks,2025-12-31,2026-12-14,,Not Started,0,745196.00,44711.76
+P085,Workforce Planning - Marketing 06,Marketing,Casey Rivera,2026-01-11,2026-05-16,,Not Started,0,753115.00,52718.05
+P086,Reporting Modernization - Customer Experience 06,Customer Experience,Jordan Kim,2026-01-22,2026-06-13,,Not Started,0,761034.00,60882.72
+P087,Supplier Integration - Supply Chain 06,Supply Chain,Avery Singh,2026-02-02,2026-07-11,,Not Started,0,768953.00,69205.77
+P088,Mobile Experience - Legal 06,Legal,Quinn Bailey,2026-02-13,2026-08-08,,Not Started,0,776872.00,15537.44
+P089,Process Improvement - Finance 06,Finance,Morgan Reed,2026-02-24,2026-09-05,,Not Started,0,784791.00,23543.73
+P090,Network Refresh - Operations 06,Operations,Drew Foster,2026-03-07,2026-10-03,,Not Started,0,792710.00,31708.40
+P091,Customer Portal - Technology 07,Technology,Alex Morgan,2026-03-18,2026-10-31,,Not Started,0,800629.00,40031.45
+P092,Cloud Migration - Human Resources 07,Human Resources,Jamie Patel,2026-03-29,2026-11-28,,Not Started,0,808548.00,48512.88
+P093,Inventory Optimization - Marketing 07,Marketing,Taylor Chen,2026-04-09,2026-12-26,,On Hold,21,816467.00,473550.86
+P094,Finance Automation - Customer Experience 07,Customer Experience,Riley Brooks,2026-04-20,2027-01-23,,On Hold,28,824386.00,486387.74
+P095,Data Governance - Supply Chain 07,Supply Chain,Casey Rivera,2026-05-01,2027-02-20,,On Hold,35,832305.00,499383.00
+P096,Learning Platform - Legal 07,Legal,Jordan Kim,2026-05-12,2027-03-20,,On Hold,42,840224.00,512536.64
+P097,Service Redesign - Finance 07,Finance,Avery Singh,2026-05-23,2027-04-17,,On Hold,49,848143.00,525848.66
+P098,Security Upgrade - Operations 07,Operations,Quinn Bailey,2026-06-03,2027-05-15,,On Hold,56,856062.00,539319.06
+P099,Regional Expansion - Technology 07,Technology,Morgan Reed,2026-06-14,2026-10-15,,On Hold,63,863981.00,552947.84
+P100,Workforce Planning - Human Resources 07,Human Resources,Drew Foster,2026-06-25,2026-11-12,,On Hold,70,871900.00,130785.00

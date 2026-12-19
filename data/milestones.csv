@@ -1,0 +1,501 @@
+﻿MilestoneID,ProjectID,MilestoneName,MilestoneDueDate,MilestoneStatus,ActualCompletionDate
+M001-01,P001,Requirements approved,2025-02-08,Completed,2025-02-07
+M001-02,P001,Design signed off,2025-03-08,Completed,2025-03-08
+M001-03,P001,Build complete,2025-04-04,Completed,2025-04-05
+M001-04,P001,User acceptance testing,2025-05-02,Completed,2025-05-04
+M001-05,P001,Launch and handover,2025-05-29,Completed,2025-06-01
+M002-01,P002,Requirements approved,2025-02-23,Completed,2025-02-23
+M002-02,P002,Design signed off,2025-03-26,Completed,2025-03-27
+M002-03,P002,Build complete,2025-04-25,Completed,2025-04-27
+M002-04,P002,User acceptance testing,2025-05-26,Completed,2025-05-29
+M002-05,P002,Launch and handover,2025-06-26,Completed,2025-06-30
+M003-01,P003,Requirements approved,2025-03-09,Completed,2025-03-10
+M003-02,P003,Design signed off,2025-04-12,Completed,2025-04-14
+M003-03,P003,Build complete,2025-05-17,Completed,2025-05-20
+M003-04,P003,User acceptance testing,2025-06-20,Completed,2025-06-24
+M003-05,P003,Launch and handover,2025-07-24,Completed,2025-07-29
+M004-01,P004,Requirements approved,2025-03-24,Completed,2025-03-26
+M004-02,P004,Design signed off,2025-04-30,Completed,2025-05-03
+M004-03,P004,Build complete,2025-06-07,Completed,2025-06-11
+M004-04,P004,User acceptance testing,2025-07-14,Completed,2025-07-19
+M004-05,P004,Launch and handover,2025-08-21,Completed,2025-08-18
+M005-01,P005,Requirements approved,2025-04-07,Completed,2025-04-10
+M005-02,P005,Design signed off,2025-05-18,Completed,2025-05-22
+M005-03,P005,Build complete,2025-06-28,Completed,2025-07-03
+M005-04,P005,User acceptance testing,2025-08-08,Completed,2025-08-05
+M005-05,P005,Launch and handover,2025-09-18,Completed,2025-09-16
+M006-01,P006,Requirements approved,2025-04-21,Completed,2025-04-25
+M006-02,P006,Design signed off,2025-06-05,Completed,2025-06-10
+M006-03,P006,Build complete,2025-07-19,Completed,2025-07-16
+M006-04,P006,User acceptance testing,2025-09-02,Completed,2025-08-31
+M006-05,P006,Launch and handover,2025-10-16,Completed,2025-10-15
+M007-01,P007,Requirements approved,2025-05-06,Completed,2025-05-11
+M007-02,P007,Design signed off,2025-06-23,Completed,2025-06-20
+M007-03,P007,Build complete,2025-08-09,Completed,2025-08-07
+M007-04,P007,User acceptance testing,2025-09-26,Completed,2025-09-25
+M007-05,P007,Launch and handover,2025-11-13,Completed,2025-11-13
+M008-01,P008,Requirements approved,2025-05-20,Completed,2025-05-17
+M008-02,P008,Design signed off,2025-07-10,Completed,2025-07-08
+M008-03,P008,Build complete,2025-08-31,Completed,2025-08-30
+M008-04,P008,User acceptance testing,2025-10-21,Completed,2025-10-21
+M008-05,P008,Launch and handover,2025-12-11,Completed,2025-12-12
+M009-01,P009,Requirements approved,2025-06-04,Completed,2025-06-02
+M009-02,P009,Design signed off,2025-07-28,Completed,2025-07-27
+M009-03,P009,Build complete,2025-09-21,Completed,2025-09-21
+M009-04,P009,User acceptance testing,2025-11-14,Completed,2025-11-15
+M009-05,P009,Launch and handover,2026-01-08,Completed,2026-01-10
+M010-01,P010,Requirements approved,2025-06-18,Completed,2025-06-17
+M010-02,P010,Design signed off,2025-08-15,Completed,2025-08-15
+M010-03,P010,Build complete,2025-10-12,Completed,2025-10-13
+M010-04,P010,User acceptance testing,2025-12-09,Completed,2025-12-11
+M010-05,P010,Launch and handover,2026-02-05,Completed,2026-02-08
+M011-01,P011,Requirements approved,2025-07-02,Completed,2025-07-02
+M011-02,P011,Design signed off,2025-09-02,Completed,2025-09-03
+M011-03,P011,Build complete,2025-11-02,Completed,2025-11-04
+M011-04,P011,User acceptance testing,2026-01-03,Completed,2026-01-06
+M011-05,P011,Launch and handover,2026-03-05,Completed,2026-03-09
+M012-01,P012,Requirements approved,2025-07-17,Completed,2025-07-18
+M012-02,P012,Design signed off,2025-09-20,Completed,2025-09-22
+M012-03,P012,Build complete,2025-11-23,Completed,2025-11-26
+M012-04,P012,User acceptance testing,2026-01-27,Completed,2026-01-31
+M012-05,P012,Launch and handover,2026-04-02,Completed,2026-04-07
+M013-01,P013,Requirements approved,2025-07-31,Completed,2025-08-02
+M013-02,P013,Design signed off,2025-10-07,Completed,2025-10-10
+M013-03,P013,Build complete,2025-12-15,Completed,2025-12-19
+M013-04,P013,User acceptance testing,2026-02-21,Completed,2026-02-26
+M013-05,P013,Launch and handover,2026-04-30,Completed,2026-04-27
+M014-01,P014,Requirements approved,2025-08-15,Completed,2025-08-18
+M014-02,P014,Design signed off,2025-10-25,Completed,2025-10-29
+M014-03,P014,Build complete,2026-01-05,Completed,2026-01-10
+M014-04,P014,User acceptance testing,2026-03-17,Completed,2026-03-14
+M014-05,P014,Launch and handover,2026-05-28,Completed,2026-05-26
+M015-01,P015,Requirements approved,2025-07-12,Completed,2025-07-16
+M015-02,P015,Design signed off,2025-08-08,Completed,2025-08-13
+M015-03,P015,Build complete,2025-09-04,Completed,2025-09-01
+M015-04,P015,User acceptance testing,2025-10-01,Completed,2025-09-29
+M015-05,P015,Launch and handover,2025-10-28,Completed,2025-10-27
+M016-01,P016,Requirements approved,2025-07-26,Completed,2025-07-31
+M016-02,P016,Design signed off,2025-08-26,Completed,2025-08-23
+M016-03,P016,Build complete,2025-09-25,Completed,2025-09-23
+M016-04,P016,User acceptance testing,2025-10-26,Completed,2025-10-25
+M016-05,P016,Launch and handover,2025-11-25,Completed,2025-11-25
+M017-01,P017,Requirements approved,2025-08-10,Completed,2025-08-07
+M017-02,P017,Design signed off,2025-09-13,Completed,2025-09-11
+M017-03,P017,Build complete,2025-10-16,Completed,2025-10-15
+M017-04,P017,User acceptance testing,2025-11-19,Completed,2025-11-19
+M017-05,P017,Launch and handover,2025-12-23,Completed,2025-12-24
+M018-01,P018,Requirements approved,2025-08-24,Completed,2025-08-22
+M018-02,P018,Design signed off,2025-09-30,Completed,2025-09-29
+M018-03,P018,Build complete,2025-11-07,Completed,2025-11-07
+M018-04,P018,User acceptance testing,2025-12-14,Completed,2025-12-15
+M018-05,P018,Launch and handover,2026-01-20,Completed,2026-01-22
+M019-01,P019,Requirements approved,2025-09-08,Completed,2025-09-07
+M019-02,P019,Design signed off,2025-10-18,Completed,2025-10-18
+M019-03,P019,Build complete,2025-11-28,Completed,2025-11-29
+M019-04,P019,User acceptance testing,2026-01-07,Completed,2026-01-09
+M019-05,P019,Launch and handover,2026-02-17,Completed,2026-02-20
+M020-01,P020,Requirements approved,2025-09-22,Completed,2025-09-22
+M020-02,P020,Design signed off,2025-11-05,Completed,2025-11-06
+M020-03,P020,Build complete,2025-12-19,Completed,2025-12-21
+M020-04,P020,User acceptance testing,2026-02-01,Completed,2026-02-04
+M020-05,P020,Launch and handover,2026-03-17,Completed,2026-03-21
+M021-01,P021,Requirements approved,2025-10-06,Completed,2025-10-07
+M021-02,P021,Design signed off,2025-11-23,Completed,2025-11-25
+M021-03,P021,Build complete,2026-01-09,Completed,2026-01-12
+M021-04,P021,User acceptance testing,2026-02-26,Completed,2026-03-02
+M021-05,P021,Launch and handover,2026-04-14,Completed,2026-04-19
+M022-01,P022,Requirements approved,2025-10-21,Completed,2025-10-23
+M022-02,P022,Design signed off,2025-12-11,Completed,2025-12-14
+M022-03,P022,Build complete,2026-01-30,Completed,2026-02-03
+M022-04,P022,User acceptance testing,2026-03-22,Completed,2026-03-27
+M022-05,P022,Launch and handover,2026-05-12,Completed,2026-05-09
+M023-01,P023,Requirements approved,2025-11-04,Completed,2025-11-07
+M023-02,P023,Design signed off,2025-12-28,Completed,2026-01-01
+M023-03,P023,Build complete,2026-02-21,Completed,2026-02-26
+M023-04,P023,User acceptance testing,2026-04-16,Completed,2026-04-13
+M023-05,P023,Launch and handover,2026-06-09,Completed,2026-06-07
+M024-01,P024,Requirements approved,2025-11-19,Completed,2025-11-23
+M024-02,P024,Design signed off,2026-01-15,Completed,2026-01-20
+M024-03,P024,Build complete,2026-03-14,Completed,2026-03-11
+M024-04,P024,User acceptance testing,2026-05-10,Completed,2026-05-08
+M024-05,P024,Launch and handover,2026-07-07,Completed,2026-07-06
+M025-01,P025,Requirements approved,2025-12-03,Completed,2025-12-08
+M025-02,P025,Design signed off,2026-02-02,Completed,2026-01-30
+M025-03,P025,Build complete,2026-04-04,Completed,2026-04-02
+M025-04,P025,User acceptance testing,2026-06-04,Completed,2026-06-03
+M025-05,P025,Launch and handover,2026-08-04,Completed,2026-08-04
+M026-01,P026,Requirements approved,2025-12-17,Completed,2025-12-14
+M026-02,P026,Design signed off,2026-02-20,Completed,2026-02-18
+M026-03,P026,Build complete,2026-04-25,Completed,2026-04-24
+M026-04,P026,User acceptance testing,2026-06-29,Completed,2026-06-29
+M026-05,P026,Launch and handover,2026-09-01,Not Started,
+M027-01,P027,Requirements approved,2026-01-01,Completed,2025-12-30
+M027-02,P027,Design signed off,2026-03-10,Completed,2026-03-09
+M027-03,P027,Build complete,2026-05-16,Completed,2026-05-16
+M027-04,P027,User acceptance testing,2026-07-23,Completed,2026-07-24
+M027-05,P027,Launch and handover,2026-09-29,Not Started,
+M028-01,P028,Requirements approved,2026-01-15,Completed,2026-01-14
+M028-02,P028,Design signed off,2026-03-27,Completed,2026-03-27
+M028-03,P028,Build complete,2026-06-07,Completed,2026-06-08
+M028-04,P028,User acceptance testing,2026-08-17,Completed,2026-08-19
+M028-05,P028,Launch and handover,2026-10-27,Not Started,
+M029-01,P029,Requirements approved,2025-12-13,Completed,2025-12-13
+M029-02,P029,Design signed off,2026-01-08,Completed,2026-01-09
+M029-03,P029,Build complete,2026-02-04,Completed,2026-02-06
+M029-04,P029,User acceptance testing,2026-03-02,Completed,2026-03-05
+M029-05,P029,Launch and handover,2026-03-29,Not Started,
+M030-01,P030,Requirements approved,2025-12-27,Completed,2025-12-28
+M030-02,P030,Design signed off,2026-01-26,Completed,2026-01-28
+M030-03,P030,Build complete,2026-02-25,Completed,2026-02-28
+M030-04,P030,User acceptance testing,2026-03-27,Completed,2026-03-31
+M030-05,P030,Launch and handover,2026-04-26,Not Started,
+M031-01,P031,Requirements approved,2026-01-10,Completed,2026-01-12
+M031-02,P031,Design signed off,2026-02-13,Completed,2026-02-16
+M031-03,P031,Build complete,2026-03-18,Completed,2026-03-22
+M031-04,P031,User acceptance testing,2026-04-21,Completed,2026-04-26
+M031-05,P031,Launch and handover,2026-05-24,Not Started,
+M032-01,P032,Requirements approved,2026-01-25,Completed,2026-01-28
+M032-02,P032,Design signed off,2026-03-03,Completed,2026-03-07
+M032-03,P032,Build complete,2026-04-08,Completed,2026-04-13
+M032-04,P032,User acceptance testing,2026-05-15,Completed,2026-05-12
+M032-05,P032,Launch and handover,2026-06-21,Not Started,
+M033-01,P033,Requirements approved,2026-02-08,Completed,2026-02-12
+M033-02,P033,Design signed off,2026-03-20,Completed,2026-03-25
+M033-03,P033,Build complete,2026-04-30,Completed,2026-04-27
+M033-04,P033,User acceptance testing,2026-06-09,Completed,2026-06-07
+M033-05,P033,Launch and handover,2026-07-19,Not Started,
+M034-01,P034,Requirements approved,2026-02-23,Completed,2026-02-28
+M034-02,P034,Design signed off,2026-04-07,Completed,2026-04-04
+M034-03,P034,Build complete,2026-05-21,Completed,2026-05-19
+M034-04,P034,User acceptance testing,2026-07-03,Completed,2026-07-02
+M034-05,P034,Launch and handover,2026-08-16,Not Started,
+M035-01,P035,Requirements approved,2026-03-09,Completed,2026-03-06
+M035-02,P035,Design signed off,2026-04-25,Completed,2026-04-23
+M035-03,P035,Build complete,2026-06-11,Completed,2026-06-10
+M035-04,P035,User acceptance testing,2026-07-28,Completed,2026-07-28
+M035-05,P035,Launch and handover,2026-09-13,Not Started,
+M036-01,P036,Requirements approved,2026-03-23,Completed,2026-03-21
+M036-02,P036,Design signed off,2026-05-13,Completed,2026-05-12
+M036-03,P036,Build complete,2026-07-02,Completed,2026-07-02
+M036-04,P036,User acceptance testing,2026-08-22,Completed,2026-08-23
+M036-05,P036,Launch and handover,2026-10-11,Not Started,
+M037-01,P037,Requirements approved,2026-04-07,Completed,2026-04-06
+M037-02,P037,Design signed off,2026-05-31,Completed,2026-05-31
+M037-03,P037,Build complete,2026-07-23,Completed,2026-07-24
+M037-04,P037,User acceptance testing,2026-09-15,Completed,2026-09-17
+M037-05,P037,Launch and handover,2026-11-08,Not Started,
+M038-01,P038,Requirements approved,2026-04-21,Completed,2026-04-21
+M038-02,P038,Design signed off,2026-06-17,Completed,2026-06-18
+M038-03,P038,Build complete,2026-08-14,Completed,2026-08-16
+M038-04,P038,User acceptance testing,2026-10-10,Completed,2026-10-13
+M038-05,P038,Launch and handover,2026-12-06,Not Started,
+M039-01,P039,Requirements approved,2026-05-06,Completed,2026-05-07
+M039-02,P039,Design signed off,2026-07-05,Completed,2026-07-07
+M039-03,P039,Build complete,2026-09-04,Completed,2026-09-07
+M039-04,P039,User acceptance testing,2026-11-03,Not Started,
+M039-05,P039,Launch and handover,2027-01-03,Not Started,
+M040-01,P040,Requirements approved,2026-05-20,Completed,2026-05-22
+M040-02,P040,Design signed off,2026-07-23,Completed,2026-07-26
+M040-03,P040,Build complete,2026-09-25,Completed,2026-09-29
+M040-04,P040,User acceptance testing,2026-11-28,Not Started,
+M040-05,P040,Launch and handover,2027-01-31,Not Started,
+M041-01,P041,Requirements approved,2026-06-03,Completed,2026-06-06
+M041-02,P041,Design signed off,2026-08-10,Completed,2026-08-14
+M041-03,P041,Build complete,2026-10-16,Completed,2026-10-21
+M041-04,P041,User acceptance testing,2026-12-23,Not Started,
+M041-05,P041,Launch and handover,2027-02-28,Not Started,
+M042-01,P042,Requirements approved,2026-06-18,Completed,2026-06-22
+M042-02,P042,Design signed off,2026-08-28,Completed,2026-09-02
+M042-03,P042,Build complete,2026-11-06,Not Started,
+M042-04,P042,User acceptance testing,2027-01-16,Not Started,
+M042-05,P042,Launch and handover,2027-03-28,Not Started,
+M043-01,P043,Requirements approved,2026-05-15,Completed,2026-05-20
+M043-02,P043,Design signed off,2026-06-10,Completed,2026-06-07
+M043-03,P043,Build complete,2026-07-07,Completed,2026-07-05
+M043-04,P043,User acceptance testing,2026-08-02,Completed,2026-08-01
+M043-05,P043,Launch and handover,2026-08-28,Not Started,
+M044-01,P044,Requirements approved,2026-05-30,Completed,2026-05-27
+M044-02,P044,Design signed off,2026-06-28,Completed,2026-06-26
+M044-03,P044,Build complete,2026-07-28,Completed,2026-07-27
+M044-04,P044,User acceptance testing,2026-08-26,Completed,2026-08-26
+M044-05,P044,Launch and handover,2026-09-25,Not Started,
+M045-01,P045,Requirements approved,2026-06-13,Completed,2026-06-11
+M045-02,P045,Design signed off,2026-07-16,Completed,2026-07-15
+M045-03,P045,Build complete,2026-08-18,Completed,2026-08-18
+M045-04,P045,User acceptance testing,2026-09-20,Completed,2026-09-21
+M045-05,P045,Launch and handover,2026-10-23,Not Started,
+M046-01,P046,Requirements approved,2026-06-27,Completed,2026-06-26
+M046-02,P046,Design signed off,2026-08-03,Completed,2026-08-03
+M046-03,P046,Build complete,2026-09-08,Completed,2026-09-09
+M046-04,P046,User acceptance testing,2026-10-15,Completed,2026-10-17
+M046-05,P046,Launch and handover,2026-11-20,Not Started,
+M047-01,P047,Requirements approved,2026-07-12,Completed,2026-07-12
+M047-02,P047,Design signed off,2026-08-21,Completed,2026-08-22
+M047-03,P047,Build complete,2026-09-29,Completed,2026-10-01
+M047-04,P047,User acceptance testing,2026-11-08,Not Started,
+M047-05,P047,Launch and handover,2026-12-18,Not Started,
+M048-01,P048,Requirements approved,2026-07-26,Completed,2026-07-27
+M048-02,P048,Design signed off,2026-09-07,Completed,2026-09-09
+M048-03,P048,Build complete,2026-10-21,Completed,2026-10-24
+M048-04,P048,User acceptance testing,2026-12-03,Not Started,
+M048-05,P048,Launch and handover,2027-01-15,Not Started,
+M049-01,P049,Requirements approved,2026-08-10,Completed,2026-08-12
+M049-02,P049,Design signed off,2026-09-25,Completed,2026-09-28
+M049-03,P049,Build complete,2026-11-11,Not Started,
+M049-04,P049,User acceptance testing,2026-12-27,Not Started,
+M049-05,P049,Launch and handover,2027-02-12,Not Started,
+M050-01,P050,Requirements approved,2026-08-24,Completed,2026-08-27
+M050-02,P050,Design signed off,2026-10-13,Completed,2026-10-17
+M050-03,P050,Build complete,2026-12-02,Not Started,
+M050-04,P050,User acceptance testing,2027-01-21,Not Started,
+M050-05,P050,Launch and handover,2027-03-12,Not Started,
+M051-01,P051,Requirements approved,2025-02-24,Completed,2025-02-28
+M051-02,P051,Design signed off,2025-04-19,Completed,2025-04-24
+M051-03,P051,Build complete,2025-06-11,Completed,2025-06-08
+M051-04,P051,User acceptance testing,2025-08-04,Completed,2025-08-02
+M051-05,P051,Launch and handover,2025-09-26,Not Started,
+M052-01,P052,Requirements approved,2025-03-11,Completed,2025-03-16
+M052-02,P052,Design signed off,2025-05-07,Completed,2025-05-04
+M052-03,P052,Build complete,2025-07-02,Completed,2025-06-30
+M052-04,P052,User acceptance testing,2025-08-28,Completed,2025-08-27
+M052-05,P052,Launch and handover,2025-10-24,Not Started,
+M053-01,P053,Requirements approved,2025-03-25,Completed,2025-03-22
+M053-02,P053,Design signed off,2025-05-24,Completed,2025-05-22
+M053-03,P053,Build complete,2025-07-24,Completed,2025-07-23
+M053-04,P053,User acceptance testing,2025-09-22,Completed,2025-09-22
+M053-05,P053,Launch and handover,2025-11-21,Not Started,
+M054-01,P054,Requirements approved,2025-04-09,Completed,2025-04-07
+M054-02,P054,Design signed off,2025-06-11,Completed,2025-06-10
+M054-03,P054,Build complete,2025-08-14,Completed,2025-08-14
+M054-04,P054,User acceptance testing,2025-10-16,Completed,2025-10-17
+M054-05,P054,Launch and handover,2025-12-19,Not Started,
+M055-01,P055,Requirements approved,2025-04-23,Completed,2025-04-22
+M055-02,P055,Design signed off,2025-06-29,Completed,2025-06-29
+M055-03,P055,Build complete,2025-09-04,Completed,2025-09-05
+M055-04,P055,User acceptance testing,2025-11-10,Completed,2025-11-12
+M055-05,P055,Launch and handover,2026-01-16,Not Started,
+M056-01,P056,Requirements approved,2025-05-07,Completed,2025-05-07
+M056-02,P056,Design signed off,2025-07-17,Completed,2025-07-18
+M056-03,P056,Build complete,2025-09-25,Completed,2025-09-27
+M056-04,P056,User acceptance testing,2025-12-05,Completed,2025-12-08
+M056-05,P056,Launch and handover,2026-02-13,Not Started,
+M057-01,P057,Requirements approved,2025-04-04,Completed,2025-04-05
+M057-02,P057,Design signed off,2025-04-30,Completed,2025-05-02
+M057-03,P057,Build complete,2025-05-25,Completed,2025-05-28
+M057-04,P057,User acceptance testing,2025-06-20,Completed,2025-06-24
+M057-05,P057,Launch and handover,2025-07-16,Not Started,
+M058-01,P058,Requirements approved,2025-04-18,Completed,2025-04-20
+M058-02,P058,Design signed off,2025-05-17,Completed,2025-05-20
+M058-03,P058,Build complete,2025-06-16,Completed,2025-06-20
+M058-04,P058,User acceptance testing,2025-07-15,Completed,2025-07-20
+M058-05,P058,Launch and handover,2025-08-13,Not Started,
+M059-01,P059,Requirements approved,2025-05-03,Completed,2025-05-06
+M059-02,P059,Design signed off,2025-06-04,Completed,2025-06-08
+M059-03,P059,Build complete,2025-07-07,Completed,2025-07-12
+M059-04,P059,User acceptance testing,2025-08-08,Completed,2025-08-05
+M059-05,P059,Launch and handover,2025-09-10,Not Started,
+M060-01,P060,Requirements approved,2025-05-17,Completed,2025-05-21
+M060-02,P060,Design signed off,2025-06-22,Completed,2025-06-27
+M060-03,P060,Build complete,2025-07-28,Completed,2025-07-25
+M060-04,P060,User acceptance testing,2025-09-02,Completed,2025-08-31
+M060-05,P060,Launch and handover,2025-10-08,Not Started,
+M061-01,P061,Requirements approved,2025-05-31,Completed,2025-06-05
+M061-02,P061,Design signed off,2025-07-10,Completed,2025-07-07
+M061-03,P061,Build complete,2025-08-18,Completed,2025-08-16
+M061-04,P061,User acceptance testing,2025-09-27,Completed,2025-09-26
+M061-05,P061,Launch and handover,2025-11-05,Not Started,
+M062-01,P062,Requirements approved,2025-06-15,Completed,2025-06-12
+M062-02,P062,Design signed off,2025-07-28,Completed,2025-07-26
+M062-03,P062,Build complete,2025-09-08,Completed,2025-09-07
+M062-04,P062,User acceptance testing,2025-10-21,Completed,2025-10-21
+M062-05,P062,Launch and handover,2025-12-03,Not Started,
+M063-01,P063,Requirements approved,2025-06-29,Completed,2025-06-27
+M063-02,P063,Design signed off,2025-08-14,Completed,2025-08-13
+M063-03,P063,Build complete,2025-09-30,Completed,2025-09-30
+M063-04,P063,User acceptance testing,2025-11-15,Completed,2025-11-16
+M063-05,P063,Launch and handover,2025-12-31,Not Started,
+M064-01,P064,Requirements approved,2025-07-14,Completed,2025-07-13
+M064-02,P064,Design signed off,2025-09-01,Completed,2025-09-01
+M064-03,P064,Build complete,2025-10-21,Completed,2025-10-22
+M064-04,P064,User acceptance testing,2025-12-09,Completed,2025-12-11
+M064-05,P064,Launch and handover,2026-01-28,Not Started,
+M065-01,P065,Requirements approved,2025-07-28,Completed,2025-07-28
+M065-02,P065,Design signed off,2025-09-19,Completed,2025-09-20
+M065-03,P065,Build complete,2025-11-11,Completed,2025-11-13
+M065-04,P065,User acceptance testing,2026-01-03,Completed,2026-01-06
+M065-05,P065,Launch and handover,2026-02-25,Not Started,
+M066-01,P066,Requirements approved,2025-08-11,Completed,2025-08-12
+M066-02,P066,Design signed off,2025-10-07,Completed,2025-10-09
+M066-03,P066,Build complete,2025-12-02,Completed,2025-12-05
+M066-04,P066,User acceptance testing,2026-01-28,Completed,2026-02-01
+M066-05,P066,Launch and handover,2026-03-25,Not Started,
+M067-01,P067,Requirements approved,2025-08-26,Completed,2025-08-28
+M067-02,P067,Design signed off,2025-10-25,Completed,2025-10-28
+M067-03,P067,Build complete,2025-12-23,Completed,2025-12-27
+M067-04,P067,User acceptance testing,2026-02-21,Completed,2026-02-26
+M067-05,P067,Launch and handover,2026-04-22,Not Started,
+M068-01,P068,Requirements approved,2025-09-09,Completed,2025-09-12
+M068-02,P068,Design signed off,2025-11-11,Completed,2025-11-15
+M068-03,P068,Build complete,2026-01-14,Completed,2026-01-19
+M068-04,P068,User acceptance testing,2026-03-18,Completed,2026-03-15
+M068-05,P068,Launch and handover,2026-05-20,Not Started,
+M069-01,P069,Requirements approved,2025-09-24,Completed,2025-09-28
+M069-02,P069,Design signed off,2025-11-29,Completed,2025-12-04
+M069-03,P069,Build complete,2026-02-04,Completed,2026-02-01
+M069-04,P069,User acceptance testing,2026-04-11,Completed,2026-04-09
+M069-05,P069,Launch and handover,2026-06-17,Not Started,
+M070-01,P070,Requirements approved,2025-10-08,Completed,2025-10-13
+M070-02,P070,Design signed off,2025-12-17,Completed,2025-12-14
+M070-03,P070,Build complete,2026-02-25,Completed,2026-02-23
+M070-04,P070,User acceptance testing,2026-05-06,Completed,2026-05-05
+M070-05,P070,Launch and handover,2026-07-15,Not Started,
+M071-01,P071,Requirements approved,2025-09-04,Completed,2025-09-01
+M071-02,P071,Design signed off,2025-09-30,Completed,2025-09-28
+M071-03,P071,Build complete,2025-10-25,Completed,2025-10-24
+M071-04,P071,User acceptance testing,2025-11-20,Completed,2025-11-20
+M071-05,P071,Launch and handover,2025-12-15,Not Started,
+M072-01,P072,Requirements approved,2025-09-19,Completed,2025-09-17
+M072-02,P072,Design signed off,2025-10-18,Completed,2025-10-17
+M072-03,P072,Build complete,2025-11-15,Completed,2025-11-15
+M072-04,P072,User acceptance testing,2025-12-14,Completed,2025-12-15
+M072-05,P072,Launch and handover,2026-01-12,Not Started,
+M073-01,P073,Requirements approved,2025-10-03,Completed,2025-10-02
+M073-02,P073,Design signed off,2025-11-04,Completed,2025-11-04
+M073-03,P073,Build complete,2025-12-07,Completed,2025-12-08
+M073-04,P073,User acceptance testing,2026-01-08,Completed,2026-01-10
+M073-05,P073,Launch and handover,2026-02-09,Not Started,
+M074-01,P074,Requirements approved,2025-10-18,Completed,2025-10-18
+M074-02,P074,Design signed off,2025-11-22,Completed,2025-11-23
+M074-03,P074,Build complete,2025-12-28,Completed,2025-12-30
+M074-04,P074,User acceptance testing,2026-02-01,Completed,2026-02-04
+M074-05,P074,Launch and handover,2026-03-09,Not Started,
+M075-01,P075,Requirements approved,2025-11-01,Completed,2025-11-02
+M075-02,P075,Design signed off,2025-12-10,Completed,2025-12-12
+M075-03,P075,Build complete,2026-01-18,Completed,2026-01-21
+M075-04,P075,User acceptance testing,2026-02-26,Completed,2026-03-02
+M075-05,P075,Launch and handover,2026-04-06,Not Started,
+M076-01,P076,Requirements approved,2025-11-15,Completed,2025-11-17
+M076-02,P076,Design signed off,2025-12-28,Completed,2025-12-31
+M076-03,P076,Build complete,2026-02-08,Completed,2026-02-12
+M076-04,P076,User acceptance testing,2026-03-23,Completed,2026-03-28
+M076-05,P076,Launch and handover,2026-05-04,Not Started,
+M077-01,P077,Requirements approved,2025-11-30,Completed,2025-12-03
+M077-02,P077,Design signed off,2026-01-15,Completed,2026-01-19
+M077-03,P077,Build complete,2026-03-01,Completed,2026-03-06
+M077-04,P077,User acceptance testing,2026-04-16,Completed,2026-04-13
+M077-05,P077,Launch and handover,2026-06-01,Not Started,
+M078-01,P078,Requirements approved,2025-12-14,Completed,2025-12-18
+M078-02,P078,Design signed off,2026-02-01,Completed,2026-02-06
+M078-03,P078,Build complete,2026-03-23,Completed,2026-03-20
+M078-04,P078,User acceptance testing,2026-05-11,Completed,2026-05-09
+M078-05,P078,Launch and handover,2026-06-29,Not Started,
+M079-01,P079,Requirements approved,2025-12-29,Completed,2026-01-03
+M079-02,P079,Design signed off,2026-02-19,Completed,2026-02-16
+M079-03,P079,Build complete,2026-04-13,Completed,2026-04-11
+M079-04,P079,User acceptance testing,2026-06-04,Completed,2026-06-03
+M079-05,P079,Launch and handover,2026-07-27,Not Started,
+M080-01,P080,Requirements approved,2026-01-12,Completed,2026-01-09
+M080-02,P080,Design signed off,2026-03-09,Completed,2026-03-07
+M080-03,P080,Build complete,2026-05-04,Completed,2026-05-03
+M080-04,P080,User acceptance testing,2026-06-29,Completed,2026-06-29
+M080-05,P080,Launch and handover,2026-08-24,Not Started,
+M081-01,P081,Requirements approved,2026-01-26,Not Started,
+M081-02,P081,Design signed off,2026-03-27,Not Started,
+M081-03,P081,Build complete,2026-05-25,Not Started,
+M081-04,P081,User acceptance testing,2026-07-24,Not Started,
+M081-05,P081,Launch and handover,2026-09-21,Not Started,
+M082-01,P082,Requirements approved,2026-02-10,Not Started,
+M082-02,P082,Design signed off,2026-04-14,Not Started,
+M082-03,P082,Build complete,2026-06-15,Not Started,
+M082-04,P082,User acceptance testing,2026-08-17,Not Started,
+M082-05,P082,Launch and handover,2026-10-19,Not Started,
+M083-01,P083,Requirements approved,2026-02-24,Not Started,
+M083-02,P083,Design signed off,2026-05-01,Not Started,
+M083-03,P083,Build complete,2026-07-07,Not Started,
+M083-04,P083,User acceptance testing,2026-09-11,Not Started,
+M083-05,P083,Launch and handover,2026-11-16,Not Started,
+M084-01,P084,Requirements approved,2026-03-11,Not Started,
+M084-02,P084,Design signed off,2026-05-19,Not Started,
+M084-03,P084,Build complete,2026-07-28,Not Started,
+M084-04,P084,User acceptance testing,2026-10-05,Not Started,
+M084-05,P084,Launch and handover,2026-12-14,Not Started,
+M085-01,P085,Requirements approved,2026-02-05,Not Started,
+M085-02,P085,Design signed off,2026-03-02,Not Started,
+M085-03,P085,Build complete,2026-03-27,Not Started,
+M085-04,P085,User acceptance testing,2026-04-21,Not Started,
+M085-05,P085,Launch and handover,2026-05-16,Not Started,
+M086-01,P086,Requirements approved,2026-02-19,Not Started,
+M086-02,P086,Design signed off,2026-03-20,Not Started,
+M086-03,P086,Build complete,2026-04-17,Not Started,
+M086-04,P086,User acceptance testing,2026-05-16,Not Started,
+M086-05,P086,Launch and handover,2026-06-13,Not Started,
+M087-01,P087,Requirements approved,2026-03-06,Not Started,
+M087-02,P087,Design signed off,2026-04-07,Not Started,
+M087-03,P087,Build complete,2026-05-08,Not Started,
+M087-04,P087,User acceptance testing,2026-06-09,Not Started,
+M087-05,P087,Launch and handover,2026-07-11,Not Started,
+M088-01,P088,Requirements approved,2026-03-20,Not Started,
+M088-02,P088,Design signed off,2026-04-24,Not Started,
+M088-03,P088,Build complete,2026-05-30,Not Started,
+M088-04,P088,User acceptance testing,2026-07-04,Not Started,
+M088-05,P088,Launch and handover,2026-08-08,Not Started,
+M089-01,P089,Requirements approved,2026-04-04,Not Started,
+M089-02,P089,Design signed off,2026-05-12,Not Started,
+M089-03,P089,Build complete,2026-06-20,Not Started,
+M089-04,P089,User acceptance testing,2026-07-28,Not Started,
+M089-05,P089,Launch and handover,2026-09-05,Not Started,
+M090-01,P090,Requirements approved,2026-04-18,Not Started,
+M090-02,P090,Design signed off,2026-05-30,Not Started,
+M090-03,P090,Build complete,2026-07-11,Not Started,
+M090-04,P090,User acceptance testing,2026-08-22,Not Started,
+M090-05,P090,Launch and handover,2026-10-03,Not Started,
+M091-01,P091,Requirements approved,2026-05-02,Not Started,
+M091-02,P091,Design signed off,2026-06-17,Not Started,
+M091-03,P091,Build complete,2026-08-01,Not Started,
+M091-04,P091,User acceptance testing,2026-09-16,Not Started,
+M091-05,P091,Launch and handover,2026-10-31,Not Started,
+M092-01,P092,Requirements approved,2026-05-17,Not Started,
+M092-02,P092,Design signed off,2026-07-05,Not Started,
+M092-03,P092,Build complete,2026-08-22,Not Started,
+M092-04,P092,User acceptance testing,2026-10-10,Not Started,
+M092-05,P092,Launch and handover,2026-11-28,Not Started,
+M093-01,P093,Requirements approved,2026-05-31,Not Started,
+M093-02,P093,Design signed off,2026-07-22,Not Started,
+M093-03,P093,Build complete,2026-09-13,In Progress,
+M093-04,P093,User acceptance testing,2026-11-04,Not Started,
+M093-05,P093,Launch and handover,2026-12-26,Not Started,
+M094-01,P094,Requirements approved,2026-06-15,Not Started,
+M094-02,P094,Design signed off,2026-08-09,Not Started,
+M094-03,P094,Build complete,2026-10-04,In Progress,
+M094-04,P094,User acceptance testing,2026-11-28,Not Started,
+M094-05,P094,Launch and handover,2027-01-23,Not Started,
+M095-01,P095,Requirements approved,2026-06-29,Not Started,
+M095-02,P095,Design signed off,2026-08-27,Not Started,
+M095-03,P095,Build complete,2026-10-25,In Progress,
+M095-04,P095,User acceptance testing,2026-12-23,Not Started,
+M095-05,P095,Launch and handover,2027-02-20,Not Started,
+M096-01,P096,Requirements approved,2026-07-13,Not Started,
+M096-02,P096,Design signed off,2026-09-14,Not Started,
+M096-03,P096,Build complete,2026-11-15,In Progress,
+M096-04,P096,User acceptance testing,2027-01-17,Not Started,
+M096-05,P096,Launch and handover,2027-03-20,Not Started,
+M097-01,P097,Requirements approved,2026-07-28,Not Started,
+M097-02,P097,Design signed off,2026-10-02,Not Started,
+M097-03,P097,Build complete,2026-12-06,In Progress,
+M097-04,P097,User acceptance testing,2027-02-10,Not Started,
+M097-05,P097,Launch and handover,2027-04-17,Not Started,
+M098-01,P098,Requirements approved,2026-08-11,Not Started,
+M098-02,P098,Design signed off,2026-10-19,Not Started,
+M098-03,P098,Build complete,2026-12-28,In Progress,
+M098-04,P098,User acceptance testing,2027-03-07,Not Started,
+M098-05,P098,Launch and handover,2027-05-15,Not Started,
+M099-01,P099,Requirements approved,2026-07-09,Not Started,
+M099-02,P099,Design signed off,2026-08-02,Not Started,
+M099-03,P099,Build complete,2026-08-27,In Progress,
+M099-04,P099,User acceptance testing,2026-09-20,Not Started,
+M099-05,P099,Launch and handover,2026-10-15,Not Started,
+M100-01,P100,Requirements approved,2026-07-23,Not Started,
+M100-02,P100,Design signed off,2026-08-20,Not Started,
+M100-03,P100,Build complete,2026-09-17,In Progress,
+M100-04,P100,User acceptance testing,2026-10-15,Not Started,
+M100-05,P100,Launch and handover,2026-11-12,Not Started,
